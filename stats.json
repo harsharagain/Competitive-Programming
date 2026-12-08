@@ -1,12 +1,12 @@
 {
-  "totalSolved": 15,
+  "totalSolved": 16,
   "currentStreak": 1,
   "maxStreak": 2,
-  "lastSyncDate": "2026-11-15",
+  "lastSyncDate": "2026-12-08",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 6,
-    "medium": 3,
+    "medium": 4,
     "hard": 0,
     "basic": 6
   },
@@ -25,16 +25,18 @@
     "LeetCode_Majority_Element": true,
     "LeetCode_Container_With_Most_Water": true,
     "LeetCode_Product_of_Array_Except_Self": true,
-    "LeetCode_Binary_Search": true
+    "LeetCode_Binary_Search": true,
+    "LeetCode_Search_in_Rotated_Sorted_Array": true
   },
   "activityHistory": {
     "2026-10-04": 8,
     "2026-10-16": 1,
     "2026-11-12": 3,
     "2026-11-13": 2,
-    "2026-11-15": 1
+    "2026-11-15": 1,
+    "2026-12-08": 1
   },
   "todayProblems": [
-    "Binary Search"
+    "Search in Rotated Sorted Array"
   ]
 }
