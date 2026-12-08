@@ -1,12 +1,12 @@
 {
-  "totalSolved": 24,
+  "totalSolved": 25,
   "currentStreak": 1,
   "maxStreak": 2,
   "lastSyncDate": "2026-12-08",
-  "todayCount": 9,
+  "todayCount": 10,
   "difficultyCounts": {
     "easy": 10,
-    "medium": 8,
+    "medium": 9,
     "hard": 0,
     "basic": 6
   },
@@ -34,7 +34,8 @@
     "LeetCode_Rotate_Array": true,
     "LeetCode_Move_Zeroes": true,
     "LeetCode_Remove_Duplicates_from_Sorted_Array": true,
-    "LeetCode_Missing_Number": true
+    "LeetCode_Missing_Number": true,
+    "LeetCode_Longest_Consecutive_Sequence": true
   },
   "activityHistory": {
     "2026-10-04": 8,
@@ -42,7 +43,7 @@
     "2026-11-12": 3,
     "2026-11-13": 2,
     "2026-11-15": 1,
-    "2026-12-08": 9
+    "2026-12-08": 10
   },
   "todayProblems": [
     "Search in Rotated Sorted Array",
@@ -53,6 +54,7 @@
     "Rotate Array",
     "Move Zeroes",
     "Remove Duplicates from Sorted Array",
-    "Missing Number"
+    "Missing Number",
+    "Longest Consecutive Sequence"
   ]
 }
