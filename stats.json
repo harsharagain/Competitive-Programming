@@ -1,11 +1,11 @@
 {
-  "totalSolved": 22,
+  "totalSolved": 23,
   "currentStreak": 1,
   "maxStreak": 2,
   "lastSyncDate": "2026-12-08",
-  "todayCount": 7,
+  "todayCount": 8,
   "difficultyCounts": {
-    "easy": 8,
+    "easy": 9,
     "medium": 8,
     "hard": 0,
     "basic": 6
@@ -32,7 +32,8 @@
     "LeetCode_Single_Element_in_a_Sorted_Array": true,
     "LeetCode_Max_Consecutive_Ones": true,
     "LeetCode_Rotate_Array": true,
-    "LeetCode_Move_Zeroes": true
+    "LeetCode_Move_Zeroes": true,
+    "LeetCode_Remove_Duplicates_from_Sorted_Array": true
   },
   "activityHistory": {
     "2026-10-04": 8,
@@ -40,7 +41,7 @@
     "2026-11-12": 3,
     "2026-11-13": 2,
     "2026-11-15": 1,
-    "2026-12-08": 7
+    "2026-12-08": 8
   },
   "todayProblems": [
     "Search in Rotated Sorted Array",
@@ -49,6 +50,7 @@
     "Single Element in a Sorted Array",
     "Max Consecutive Ones",
     "Rotate Array",
-    "Move Zeroes"
+    "Move Zeroes",
+    "Remove Duplicates from Sorted Array"
   ]
 }
