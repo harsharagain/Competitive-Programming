@@ -1,12 +1,12 @@
 {
-  "totalSolved": 17,
+  "totalSolved": 18,
   "currentStreak": 1,
   "maxStreak": 2,
   "lastSyncDate": "2026-12-08",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 6,
-    "medium": 5,
+    "medium": 6,
     "hard": 0,
     "basic": 6
   },
@@ -27,7 +27,8 @@
     "LeetCode_Product_of_Array_Except_Self": true,
     "LeetCode_Binary_Search": true,
     "LeetCode_Search_in_Rotated_Sorted_Array": true,
-    "LeetCode_Peak_Index_in_a_Mountain_Array": true
+    "LeetCode_Peak_Index_in_a_Mountain_Array": true,
+    "LeetCode_Find_Peak_Element": true
   },
   "activityHistory": {
     "2026-10-04": 8,
@@ -35,10 +36,11 @@
     "2026-11-12": 3,
     "2026-11-13": 2,
     "2026-11-15": 1,
-    "2026-12-08": 2
+    "2026-12-08": 3
   },
   "todayProblems": [
     "Search in Rotated Sorted Array",
-    "Peak Index in a Mountain Array"
+    "Peak Index in a Mountain Array",
+    "Find Peak Element"
   ]
 }
