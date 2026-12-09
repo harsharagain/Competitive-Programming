@@ -25,3 +25,4 @@
 | 23 | [Remove Duplicates from Sorted Array](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array) | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | 08 Dec 2026 | 09:11 pm |
 | 24 | [Missing Number](./LeetCode/Easy/Missing%20Number) | [LeetCode](https://leetcode.com/problems/missing-number/) | Easy | 08 Dec 2026 | 09:17 pm |
 | 25 | [Longest Consecutive Sequence](./LeetCode/Medium/Longest%20Consecutive%20Sequence) | [LeetCode](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | 08 Dec 2026 | 09:47 pm |
+| 26 | [Poor Pigs](./LeetCode/Hard/Poor%20Pigs) | [LeetCode](https://leetcode.com/problems/poor-pigs/) | Hard | 09 Dec 2026 | 07:54 pm |

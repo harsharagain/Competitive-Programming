@@ -1,13 +1,13 @@
 {
-  "totalSolved": 25,
-  "currentStreak": 1,
+  "totalSolved": 26,
+  "currentStreak": 2,
   "maxStreak": 2,
-  "lastSyncDate": "2026-12-08",
-  "todayCount": 10,
+  "lastSyncDate": "2026-12-09",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 10,
     "medium": 9,
-    "hard": 0,
+    "hard": 1,
     "basic": 6
   },
   "syncedProblems": {
@@ -35,7 +35,8 @@
     "LeetCode_Move_Zeroes": true,
     "LeetCode_Remove_Duplicates_from_Sorted_Array": true,
     "LeetCode_Missing_Number": true,
-    "LeetCode_Longest_Consecutive_Sequence": true
+    "LeetCode_Longest_Consecutive_Sequence": true,
+    "LeetCode_Poor_Pigs": true
   },
   "activityHistory": {
     "2026-10-04": 8,
@@ -43,18 +44,10 @@
     "2026-11-12": 3,
     "2026-11-13": 2,
     "2026-11-15": 1,
-    "2026-12-08": 10
+    "2026-12-08": 10,
+    "2026-12-09": 1
   },
   "todayProblems": [
-    "Search in Rotated Sorted Array",
-    "Peak Index in a Mountain Array",
-    "Find Peak Element",
-    "Single Element in a Sorted Array",
-    "Max Consecutive Ones",
-    "Rotate Array",
-    "Move Zeroes",
-    "Remove Duplicates from Sorted Array",
-    "Missing Number",
-    "Longest Consecutive Sequence"
+    "Poor Pigs"
   ]
 }
