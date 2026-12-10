@@ -1,12 +1,12 @@
 {
-  "totalSolved": 34,
+  "totalSolved": 35,
   "currentStreak": 3,
   "maxStreak": 3,
   "lastSyncDate": "2026-12-10",
-  "todayCount": 8,
+  "todayCount": 9,
   "difficultyCounts": {
     "easy": 16,
-    "medium": 11,
+    "medium": 12,
     "hard": 1,
     "basic": 6
   },
@@ -44,7 +44,8 @@
     "LeetCode_Remove_Outermost_Parentheses": true,
     "LeetCode_Maximum_Nesting_Depth_of_the_Parentheses": true,
     "LeetCode_Roman_to_Integer": true,
-    "LeetCode_String_to_Integer_(atoi)": true
+    "LeetCode_String_to_Integer_(atoi)": true,
+    "LeetCode_Pow(x,_n)": true
   },
   "activityHistory": {
     "2026-10-04": 8,
@@ -54,7 +55,7 @@
     "2026-11-15": 1,
     "2026-12-08": 10,
     "2026-12-09": 1,
-    "2026-12-10": 8
+    "2026-12-10": 9
   },
   "todayProblems": [
     "Search Insert Position",
@@ -64,6 +65,7 @@
     "Remove Outermost Parentheses",
     "Maximum Nesting Depth of the Parentheses",
     "Roman to Integer",
-    "String to Integer (atoi)"
+    "String to Integer (atoi)",
+    "Pow(x, n)"
   ]
 }
