@@ -1,12 +1,12 @@
 {
-  "totalSolved": 33,
+  "totalSolved": 34,
   "currentStreak": 3,
   "maxStreak": 3,
   "lastSyncDate": "2026-12-10",
-  "todayCount": 7,
+  "todayCount": 8,
   "difficultyCounts": {
     "easy": 16,
-    "medium": 10,
+    "medium": 11,
     "hard": 1,
     "basic": 6
   },
@@ -43,7 +43,8 @@
     "LeetCode_Find_First_and_Last_Position_of_Element_in_Sorted_Array": true,
     "LeetCode_Remove_Outermost_Parentheses": true,
     "LeetCode_Maximum_Nesting_Depth_of_the_Parentheses": true,
-    "LeetCode_Roman_to_Integer": true
+    "LeetCode_Roman_to_Integer": true,
+    "LeetCode_String_to_Integer_(atoi)": true
   },
   "activityHistory": {
     "2026-10-04": 8,
@@ -53,7 +54,7 @@
     "2026-11-15": 1,
     "2026-12-08": 10,
     "2026-12-09": 1,
-    "2026-12-10": 7
+    "2026-12-10": 8
   },
   "todayProblems": [
     "Search Insert Position",
@@ -62,6 +63,7 @@
     "Find First and Last Position of Element in Sorted Array",
     "Remove Outermost Parentheses",
     "Maximum Nesting Depth of the Parentheses",
-    "Roman to Integer"
+    "Roman to Integer",
+    "String to Integer (atoi)"
   ]
 }
