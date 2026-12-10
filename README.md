@@ -26,3 +26,4 @@
 | 24 | [Missing Number](./LeetCode/Easy/Missing%20Number) | [LeetCode](https://leetcode.com/problems/missing-number/) | Easy | 08 Dec 2026 | 09:17 pm |
 | 25 | [Longest Consecutive Sequence](./LeetCode/Medium/Longest%20Consecutive%20Sequence) | [LeetCode](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | 08 Dec 2026 | 09:47 pm |
 | 26 | [Poor Pigs](./LeetCode/Hard/Poor%20Pigs) | [LeetCode](https://leetcode.com/problems/poor-pigs/) | Hard | 09 Dec 2026 | 07:54 pm |
+| 27 | [Search Insert Position](./LeetCode/Easy/Search%20Insert%20Position) | [LeetCode](https://leetcode.com/problems/search-insert-position/) | Easy | 10 Dec 2026 | 08:24 am |
