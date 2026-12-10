@@ -27,3 +27,4 @@
 | 25 | [Longest Consecutive Sequence](./LeetCode/Medium/Longest%20Consecutive%20Sequence) | [LeetCode](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | 08 Dec 2026 | 09:47 pm |
 | 26 | [Poor Pigs](./LeetCode/Hard/Poor%20Pigs) | [LeetCode](https://leetcode.com/problems/poor-pigs/) | Hard | 09 Dec 2026 | 07:54 pm |
 | 27 | [Search Insert Position](./LeetCode/Easy/Search%20Insert%20Position) | [LeetCode](https://leetcode.com/problems/search-insert-position/) | Easy | 10 Dec 2026 | 08:24 am |
+| 28 | [Find Smallest Letter Greater Than Target](./LeetCode/Easy/Find%20Smallest%20Letter%20Greater%20Than%20Target) | [LeetCode](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | Easy | 10 Dec 2026 | 08:45 am |
