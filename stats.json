@@ -1,12 +1,12 @@
 {
-  "totalSolved": 29,
+  "totalSolved": 30,
   "currentStreak": 3,
   "maxStreak": 3,
   "lastSyncDate": "2026-12-10",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 13,
-    "medium": 9,
+    "medium": 10,
     "hard": 1,
     "basic": 6
   },
@@ -39,7 +39,8 @@
     "LeetCode_Poor_Pigs": true,
     "LeetCode_Search_Insert_Position": true,
     "LeetCode_Find_Smallest_Letter_Greater_Than_Target": true,
-    "LeetCode_Maximum_Count_of_Positive_Integer_and_Negative_Integer": true
+    "LeetCode_Maximum_Count_of_Positive_Integer_and_Negative_Integer": true,
+    "LeetCode_Find_First_and_Last_Position_of_Element_in_Sorted_Array": true
   },
   "activityHistory": {
     "2026-10-04": 8,
@@ -49,11 +50,12 @@
     "2026-11-15": 1,
     "2026-12-08": 10,
     "2026-12-09": 1,
-    "2026-12-10": 3
+    "2026-12-10": 4
   },
   "todayProblems": [
     "Search Insert Position",
     "Find Smallest Letter Greater Than Target",
-    "Maximum Count of Positive Integer and Negative Integer"
+    "Maximum Count of Positive Integer and Negative Integer",
+    "Find First and Last Position of Element in Sorted Array"
   ]
 }
