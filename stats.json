@@ -1,14 +1,14 @@
 {
-  "totalSolved": 37,
+  "totalSolved": 39,
   "currentStreak": 1,
   "maxStreak": 3,
   "lastSyncDate": "2027-01-01",
-  "todayCount": 1,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 18,
     "medium": 12,
     "hard": 1,
-    "basic": 6
+    "basic": 8
   },
   "syncedProblems": {
     "Codeforces_71A._Way_Too_Long_Words": true,
@@ -47,7 +47,9 @@
     "LeetCode_String_to_Integer_(atoi)": true,
     "LeetCode_Pow(x,_n)": true,
     "LeetCode_Palindrome_Number": true,
-    "LeetCode_First_Bad_Version": true
+    "LeetCode_First_Bad_Version": true,
+    "Codeforces_617A_-_Elephant": true,
+    "Codeforces_705A_-_Hulk": true
   },
   "activityHistory": {
     "2026-10-04": 8,
@@ -59,9 +61,11 @@
     "2026-12-09": 1,
     "2026-12-10": 9,
     "2026-12-13": 1,
-    "2027-01-01": 1
+    "2027-01-01": 3
   },
   "todayProblems": [
-    "First Bad Version"
+    "First Bad Version",
+    "617A - Elephant",
+    "705A - Hulk"
   ]
 }
