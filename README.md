@@ -40,3 +40,4 @@
 | 38 | [617A - Elephant](./Codeforces/basic/617A%20-%20Elephant) | [Codeforces](https://codeforces.com/problemset/problem/617/A) | basic | 01 Jan 2027 | 11:11 pm |
 | 39 | [705A - Hulk](./Codeforces/basic/705A%20-%20Hulk) | [Codeforces](https://codeforces.com/problemset/problem/705/A) | basic | 01 Jan 2027 | 11:21 pm |
 | 40 | [A - Bear and Big Brother](./Codeforces/basic/A%20-%20Bear%20and%20Big%20Brother) | [Codeforces](https://codeforces.com/contest/791/problem/A) | basic | 02 Jan 2027 | 09:47 am |
+| 41 | [Second Largest Digit in a String](./LeetCode/Easy/Second%20Largest%20Digit%20in%20a%20String) | [LeetCode](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | 02 Jan 2027 | 06:27 pm |
