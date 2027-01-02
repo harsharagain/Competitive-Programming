@@ -39,3 +39,4 @@
 | 37 | [First Bad Version](./LeetCode/Easy/First%20Bad%20Version) | [LeetCode](https://leetcode.com/problems/first-bad-version/) | Easy | 01 Jan 2027 | 10:40 pm |
 | 38 | [617A - Elephant](./Codeforces/basic/617A%20-%20Elephant) | [Codeforces](https://codeforces.com/problemset/problem/617/A) | basic | 01 Jan 2027 | 11:11 pm |
 | 39 | [705A - Hulk](./Codeforces/basic/705A%20-%20Hulk) | [Codeforces](https://codeforces.com/problemset/problem/705/A) | basic | 01 Jan 2027 | 11:21 pm |
+| 40 | [A - Bear and Big Brother](./Codeforces/basic/A%20-%20Bear%20and%20Big%20Brother) | [Codeforces](https://codeforces.com/contest/791/problem/A) | basic | 02 Jan 2027 | 09:47 am |
